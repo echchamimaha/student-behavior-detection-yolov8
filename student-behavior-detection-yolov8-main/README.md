@@ -232,7 +232,7 @@ React · Vite · CSS · FastAPI · Uvicorn · Ultralytics YOLOv8 · PyTorch · O
 
 ## Need something?
 
-Questions, a bigger or cleaner version of the dataset, the Colab notebook, a trained model for another classroom setup — just email me: **mr.fakir.mohammed@gmail.com**.
+Questions, a bigger or cleaner version of the dataset, the Colab notebook, a trained model for another classroom setup — just email me: **echchamimaha2@gmail.com**.
 
 ## License
 
